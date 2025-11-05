@@ -1,0 +1,8 @@
+{
+  "name": "Benim DiziBOX Repo",
+  "description": "Kişisel uzantısı",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/bektasonline/bkts/main/plugins.json"
+  ]
+}
