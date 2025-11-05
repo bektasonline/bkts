@@ -1,7 +1,13 @@
 {
   "name": "Benim DiziBOX Repo",
-  "description": "Kişisel uzantısı",
+  "description": "Kişisel CloudStream uzantıları",
   "manifestVersion": 1,
+  "extended": {
+    "author": "Sen",
+    "version": "1.0",
+    "icon": "https://i.imgur.com/6jVzJ.jpg",
+    "background": "https://i.imgur.com/examplebg.jpg"
+  },
   "pluginLists": [
     "https://raw.githubusercontent.com/bektasonline/bkts/main/plugins.json"
   ]
